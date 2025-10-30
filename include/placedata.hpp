@@ -9,8 +9,10 @@ public:
   int MacroCount;
   int netCount;
   int pinCount;
-
   int numRows;
+  int numNodes = 0;        
+  int numTerminals = 0;  
+  std::vector<Node> v_Node;
   size_t max_net_degree{0};
   std::map<int, int> pin_num;
 
@@ -69,6 +71,7 @@ public:
   //计算终端 terminal 的密度 terminalDensity
   //对每一个终端，计算其与网格重叠的区域 OATerminal，将其乘以 targetDensity
   //后累加，即bins[i][j]->terminalDensity += targetDensity *OATerminal
+
   void calculate_bins_density();
 
 

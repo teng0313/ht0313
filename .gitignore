@@ -1,2 +1,15 @@
 build/
 adaptec1/
+# 忽略 Visual Studio 自动生成的缓存
+.vs/
+*.vsidx
+*.user
+*.suo
+*.dbmdl
+*.opendb
+*.VC.db
+*.vscode/
+Debug/
+Release/
+bin/
+obj/
